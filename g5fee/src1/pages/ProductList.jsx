@@ -1,0 +1,32 @@
+import { useEffect, useState } from "react";
+
+export function ProductList(){
+    const[products,setProducts] = useState([]);
+    useEffect(()=>{
+        const stringData = localStorage.getItem("products");
+        const arrayObject = stringData ? JSON.parse(stringData);
+        setProducts(arrayObject);
+    },[]);
+    const plist = products.filter((p)=> p.category === category);
+    const cards = plist.map((p)=>(
+        <div key={p.id} className="card2 p2 fx sh2">
+            <div className="w50">Image</div>
+            <div className="w50 fy jsb">
+                id:{p.id}
+                <br/>{p.brand}
+                <br/>Price:{p.price}/-
+                <br/><button className="bg50">Add to Cart</button>
+            </div>
+        </div>
+    ));
+
+    return(
+        <div>
+            <h3>Product Category:{category}</h3>
+            <div className="fx mt2" style={{flexWrap:"wrap"}}>
+                {cards}
+            </div>
+        </div>
+    );
+
+}

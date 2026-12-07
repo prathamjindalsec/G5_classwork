@@ -1,0 +1,62 @@
+body{
+    margin: 1px;
+}
+
+#box1{
+    width: 200px;
+    height: 200px;
+    border: 4px solid;
+    font-size: 10em;
+    text-align: center;
+    background-color: beige;
+    transform: translatex(50px);
+    /*transform translate y will perform reverse shifting in y axis and transform x will perform shifting in x axis */
+}
+#box2{
+    width: 200px;
+    height: 200px;
+    border: 4px solid;
+    font-size: 10em;
+    text-align: center;
+    background-color: beige;
+    transform: rotatez(45deg);
+    /*tranform rotate z will rotate*/
+}
+#box3{
+    width: 200px;
+    height: 200px;
+    border: 4px solid;
+    font-size: 10em;
+    text-align: center;
+    background-color: beige;
+    transform: scale(2, 2);
+
+}
+#box4{
+    width: 200px;
+    height: 200px;
+    border: 4px solid;
+    font-size: 10em;
+    text-align: center;
+    background-color: beige;
+    transform: skewx(45deg);
+
+}
+#box5{
+    width: 200px;
+    height: 200px;
+    border: 4px solid;
+    font-size: 3em;
+    text-align: center;
+    background-color: beige;
+    transform: translatex(100%) rotatez(45deg) scale(1.1);
+}
+#imgg{
+    width: 200px;
+    height: 200px;
+    border: 4px solid;
+    font-size: 3em;
+    text-align: center;
+    background-color: beige;
+    transform: translatex(100%) rotatez(10deg) scale(1.1);
+}

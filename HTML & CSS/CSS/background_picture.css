@@ -1,0 +1,14 @@
+body{
+    background-image: url(background.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+h1{
+    color: red;
+}
+p{
+    color: aliceblue;
+    width: 150px;
+    text-align: center;
+}

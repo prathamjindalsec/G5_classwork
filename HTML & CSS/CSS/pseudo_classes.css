@@ -1,0 +1,39 @@
+a:link{
+    color: rgb(219, 158, 3);
+    font-size: large;
+    border: 2px solid;
+    border-radius: 10px;
+}
+a:visited{
+    color: rgb(205, 205, 235);
+    font-size: small;
+}
+a:hover{
+    color: rgb(54, 246, 54);
+    font-size: larger;
+}
+a:active{
+    color: red;
+    font-size: larger;
+}
+li:hover{
+    background-color: yellow;
+    display: inline;
+}
+li:not(:hover){
+    background-color: rgb(188, 184, 184);
+    display: inline;
+}
+li:nth-child(3){
+    background-color: aqua;
+    display: inline;
+}
+.greeting p{
+    background-color: blue;
+    padding: 10px;
+    display: none;
+
+}
+.greeting:hover p{
+display: block;
+}

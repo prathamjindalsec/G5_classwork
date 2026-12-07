@@ -1,0 +1,13 @@
+body{
+    border: solid 2px;
+    display: flow-root;
+}
+#img{
+    float: left;
+    margin-right: 10px;
+}
+#baby{
+    float: right;
+    margin-left: 10px;
+    margin-top: 10px;
+}

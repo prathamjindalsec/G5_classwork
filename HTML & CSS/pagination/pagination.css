@@ -1,0 +1,19 @@
+.pagaination{
+    text-align: center;
+}
+.pagaination a{
+    color: black;
+    text-decoration: none;
+    padding: 6px 20px;
+    display: inline-block;
+}
+.pagaination a.active{
+    background-color: greenyellow;
+    font-weight: bold;
+    border: 1px solid;
+}
+.pagaination a:hover:not(.active){
+    background-color: grey;
+    font-weight: bold;
+    border: 1px solid;
+}

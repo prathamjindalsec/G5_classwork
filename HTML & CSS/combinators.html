@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/combinators.css">
+    <title>Combinator</title>
+    <!--
+        Combinators = explains the relationship between listed selectors
+            " " = descendant (it will make change to specific element which we will choose)
+            ">" = child  (it will only make change to element that are direct under the id {think of only to children not to grand children})
+            "~" = general sibling (only apply to rest elements which are part of main body not subelement)
+            "+" = adjacent sibling (only apply to next element and it should not be under any subelement)
+
+            eg div > p
+    -->
+</head>
+<body>
+    <div id="container">
+        <p>This is #1</p>
+        <p>This is #3</p>
+        <div>
+            <p>This is #3</p>
+        </div>
+    </div>
+    <p>This is #4</p>
+    <p>This is #5</p>
+    <div>
+    <p>This is #6</p>
+    <p>This is #7</p>
+    </div>
+</body>
+</html>

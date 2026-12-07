@@ -1,0 +1,31 @@
+.icons{
+    text-align: center;
+}
+.icons a{
+    text-decoration: none;
+    margin: 15px;
+}
+.fa-solid.fa-house.fa-2x{
+    color: rgb(128, 128, 128);
+}
+.fa-solid.fa-house.fa-2x:hover{
+    color: black;
+}
+.fa-notdog.fa-solid.fa-face-smile.fa-2x{
+    color: rgb(255, 255, 0);
+}
+.fa-notdog.fa-solid.fa-face-smile.fa-2x:hover{
+    color: black;
+}
+.fa-solid.fa-poo.fa-2x{
+    color: rgb(121, 34, 34);
+}
+.fa-solid.fa-poo.fa-2x:hover{
+    color: black;
+}
+.fa-solid.fa-water.fa-2x{
+    color: rgb(131, 207, 232);
+}
+.fa-solid.fa-water.fa-2x:hover{
+    color: black;
+}

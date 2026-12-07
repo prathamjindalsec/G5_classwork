@@ -1,0 +1,13 @@
+/*First number in shadow is for horizontal offset, 
+second is for vertical offset and 
+third is for blurr effect*/
+h1{
+    text-shadow: 3px 3px 5px red, 2px 2px 3px blue;
+}
+#box1{
+    width: 300px;
+    height: 150px;
+    background-color: beige;
+    box-shadow: 2px 2px 5px ;
+
+}

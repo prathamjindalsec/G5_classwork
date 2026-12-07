@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Creating Form</title>
+</head>
+<body>
+    <form action="textfile.php" method="post" enctype="multipart/form-data">
+        <label for="username">Username:</label>
+        <input type="text" id="username" placeholder="Abhi Jindal" maxlength="20" required>
+        <br>
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" minlength="6" maxlength="20">
+        <br>
+        <label for="email" >Email:</label>
+        <input type="email" id="email" required placeholder="abc@gmail.com" >
+        <br>
+        <label for="phone">Phone#:</label>
+        <input type="tel" id="phone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+        <br>
+        <label for="bday">Birthdate:</label>
+        <input type="date" id="bday" >
+        <br>
+        <label for="qt">quantity:</label>
+        <input type="number" id="qt" min="0" max="99" value="1" >
+        <br>
+        <label for="title">Title:</label>
+        <label for="Mr.">Mr.</label>
+        <input type="radio" name="ps">
+        <label for="Mrs.">Mrs.</label>
+        <input type="radio" name="ps">
+        <label for="Dr.">Dr.</label>
+        <input type="radio" name="ps">
+        <label for="Er.">Er.</label>
+        <input type="radio" name="ps">
+        <label for="Phd.">Phd.</label>
+        <input type="radio" name="ps">
+        <br>
+        <label for="Payment">Payment</label>
+        <select >
+            <option value="Visa">Visa</option>
+            <option value="Gift card">Gift Card</option>
+            <option value="COD">COD</option>
+        </select>
+        <br>
+        <label for="T&C">T&C</label>
+        <input type="checkbox" id="T&C">
+        <br>
+        <label for="file">File:</label>
+        <input type="file" id="file" accept="image/png, image/jepg">
+        <br>
+        <label for="feedback">Feedback:</label>
+        <textarea  id="feedback" rows="3" cols="25"></textarea>
+        <br>
+        <input type="reset" >
+        <input type="submit">
+    </form>
+</body>
+</html>

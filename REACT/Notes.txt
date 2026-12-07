@@ -1,0 +1,17 @@
+React:
+It is javascript library not framework, it is used to easily build web user interfaces. It use 
+component, component is a self contained section of code that functions as a reusable building block
+*Lego is just similar to react component each lego represent the section of reusable javascript
+
+React uses a syntax extension of java script known as jsx meaning java script xml
+jsx
+
+React for different platforms
+React.js → Build websites and web applications.
+React Native → Build mobile apps for Android and iOS using React concepts.
+React Native Web → Use React Native components on the web.
+
+npm and npx are used to install and manage JavaScript packages.
+npm: This downloads React into your project and adds it to your dependencies.
+npx: You don't necessarily need to permanently install create-vite globally just to use the command
+(it is just use to run the pakage once)
